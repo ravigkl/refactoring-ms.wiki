@@ -21,3 +21,9 @@ docker container run \
   jenkinsci/blueocean
 
 Step5: docker exec Jenkins-blueocean cat /var/jenkins_home/secrets/initialAdminPassword
+
+Clean the cache for github.com for the password change into mackbook
+$git credential-osxkeychain erase
+host=github.com
+protocol=https
+Press Enter
